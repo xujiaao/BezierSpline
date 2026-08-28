@@ -1,3 +1,5 @@
+
+
 # BezierSpline
 
 [![Download](https://api.bintray.com/packages/xujiaao/android/bezier-spline/images/download.svg)](https://bintray.com/xujiaao/android/bezier-spline/_latestVersion)
@@ -11,6 +13,8 @@ Helps to simulate curves such as `Sine Curve`, `Wave` etc... [Here](https://gith
 ## Usage
 
 Copy [BezierSpline.java](bezier-spline/src/main/java/com/xujiaao/android/bezier/spline/BezierSpline.java) to your project.
+
+The constructor requires at least two knot points.
 
 ````java
 private final Path mPath = new Path();
